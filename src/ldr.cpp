@@ -593,7 +593,7 @@ VB_NS::Result VB_NS::VB(
     size_t int_step = 0;
     size_t max_step = n_idv * sqrt(10);
     double delta = 10;
-    vec ELBO(max_step, arma::fill::zeros);
+    vec ELBO(max_step + 1, arma::fill::zeros);
 
     // WritelmmBeta(beta);
     if (n_k == 1)
